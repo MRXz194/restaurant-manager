@@ -1,0 +1,171 @@
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.MaXacNhan.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.SuggestedBindingRedirects.cache
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.MaXacNhan.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\Vu Khanh Linh\Downloads\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.dll
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.dll
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.xml
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.xml
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.MaXacNhan.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.sendcode.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ Án\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Ghichu.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.dll
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.xml
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.xml
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Ghichu.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.sendcode.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Ghichu.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.sendcode.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.dll
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.xml
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\bin\Debug\Twilio.xml
+C:\Users\2 thang\Desktop\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (1)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.dll
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Twilio.dll
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Newtonsoft.Json.xml
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\bin\Debug\Twilio.xml
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangki.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Dangnhap.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.DatBan.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Forgot_Password.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Ghichu.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HeThong.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.HoaDon.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Manhinhcho.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.NhanVien.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.Properties.Resources.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.sendcode.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThongKe.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.ThucDon.resources
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.GenerateResource.cache
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CopyComplete
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\2 thang\Desktop\ĐỒ ÁN 2023\Đồ án .net quản lý nhà hàng\Code\QuanLyNhaHang (da sua)\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb
